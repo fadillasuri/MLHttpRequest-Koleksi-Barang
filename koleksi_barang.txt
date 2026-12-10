@@ -1,0 +1,10 @@
+1. NIM: 21110001 | Nama: Andi Pratama | Hobi: Fotografi | Barang: Kamera DSLR Canon EOS 200D | Kategori: Elektronik
+2. NIM: 21110002 | Nama: Budi Santoso | Hobi: Membaca | Barang: Buku Seri Interoperabilitas Sistem | Kategori: Buku
+3. NIM: 21110003 | Nama: Citra Lestari | Hobi: Menulis | Barang: Mechanical Keyboard Keychron K2 | Kategori: Aksesori Komputer
+4. NIM: 21110004 | Nama: Dedi Kurniawan | Hobi: Bersepeda | Barang: Sepeda Lipat Pacific Noris | Kategori: Olahraga
+5. NIM: 21110005 | Nama: Eka Wijaya | Hobi: Bermain Musik | Barang: Gitar Akustik Yamaha F310 | Kategori: Alat Musik
+6. NIM: 21110006 | Nama: Fajar Nugroho | Hobi: Gaming | Barang: Headset Gaming Logitech G435 | Kategori: Audio
+7. NIM: 21110007 | Nama: Gita Maharani | Hobi: Melukis | Barang: Set Cat Akrilik & Kanvas | Kategori: Seni
+8. NIM: 21110008 | Nama: Hendra Saputra | Hobi: Travelling | Barang: Ransel Carrier 45L | Kategori: Perlengkapan Perjalanan
+9. NIM: 21110009 | Nama: Indah Permata | Hobi: Menyeduh Kopi | Barang: V60 Dripper & Grinder Manual | Kategori: Peralatan Kopi
+10. NIM: 21110010 | Nama: Joko Susilo | Hobi: Mengoleksi Jam | Barang: Jam Tangan Seiko 5 Sports | Kategori: Fesyen

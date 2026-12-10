@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Koleksi Barang - XMLHttpRequest</title>
+  </head>
+  <body>
+    <h2>Using the XMLHttpRequest Object - Koleksi Barang</h2>
+
+    <div id="demo">
+      <p>Klik tombol di bawah untuk memuat data koleksi barang.</p>
+    </div>
+
+    <button type="button" onclick="loadXMLDoc()">Change Content</button>
+
+    <script>
+      function loadXMLDoc() {
+        var xhttp = new XMLHttpRequest();
+        xhttp.onreadystatechange = function () {
+          if (this.readyState == 4 && this.status == 200) {
+            document.getElementById("demo").innerHTML =
+              "<pre>" + this.responseText + "</pre>";
+          }
+        };
+        xhttp.open("GET", "koleksi_barang.txt", true);
+        xhttp.send();
+      }
+    </script>
+  </body>
+</html>
